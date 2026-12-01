@@ -85,7 +85,7 @@ app.delete('/api/students/:studentId', async (req, res) => {
             return res.status(404).json({ error: 'Student not found' });
         }
         res.status(200).json({
-            message: 'Student deleted successfully!!',
+            message: 'Student deleted successfully!',
             student: result.rows[0]
         });
     } catch (error) {
